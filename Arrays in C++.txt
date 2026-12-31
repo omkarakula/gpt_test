@@ -1,0 +1,174 @@
+Arrays in C++:
+------------------
+
+1. Introduction to Arrays:
+--------------------------------
+What is an Array?
+
+An array is a collection of elements of the same data type stored in consecutive memory locations under a single variable name.
+
+Instead of declaring separate variables for multiple values, we can store them in one array.
+
+Example: Without Arrays
+int mark1 = 85;
+int mark2 = 90;
+int mark3 = 75;
+int mark4 = 95;
+int mark5 = 80;
+
+
+Here, we need five different variables to store five marks.
+
+Example: With Arrays
+int marks[5] = {85, 90, 75, 95, 80};
+
+
+Now all five marks are stored using a single array variable.
+
+Why do we use Arrays:
+------------------------------
+- Store multiple values using one variable name.
+- Reduce the number of individual variables.
+- Access elements using index numbers.
+- Easily process data using loops.
+- Useful for sorting and searching operations.
+
+Important Characteristics:
+--------------------------------
+1. An array stores elements of the same data type.
+2. Array elements are stored in contiguous memory locations.
+3. Array indexing starts from 0.
+4. Array size is fixed after declaration for a normal built-in array.
+2. Array Declaration and Initialization
+What is Array Declaration?
+
+Array declaration means creating an array by specifying its data type, name and size.
+
+Syntax:
+data_type array_name[size];
+
+
+Example:
+int numbers[5];
+
+
+- int – Data type.
+- numbers – Array name.
+- 5 – Number of elements.
+What is Array Initialization?
+
+Array initialization means assigning values to an array.
+
+Example 1: Initialization during declaration
+int numbers[5] = {10, 20, 30, 40, 50};
+
+
+
+Example 2: Without specifying size
+
+int numbers[] = {10, 20, 30, 40};
+
+Example 3: Partial initialization
+
+int numbers[5] = {10, 20};
+
+
+Remaining elements are initialized to zero.
+
+Values:
+10  20  0  0  0
+
+Example 4: Initialize all elements to zero
+int numbers[5] = {0};
+
+
+All five elements become zero.
+
+
+3. Accessing Array Elements
+What is an Array Index?
+
+An index is the position number used to access an individual element in an array.
+
+Array indexing starts from 0, not 1.
+
+Example:
+int numbers[5] = {10, 20, 30, 40, 50};
+
+Accessing individual elements:
+cout << numbers[0] << endl;
+cout << numbers[2] << endl;
+cout << numbers[4] << endl;
+
+//traversing arrays using loops
+#include<iostream>
+using namespace std;
+int main()
+{
+    int numbers[5]={10,20,30,40,50};
+    for(int i=0;i<5;i++)
+    {
+        cout<<numbers[i]<<endl;
+    }
+    return 0;
+}
+
+//using while loop:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int numbers[5]={10,20,30,40,50};
+    int i=0;
+    while(i<5)
+    {
+        cout<<numbers[i]<<endl;
+    }
+    return 0;
+}
+//range-base for loop:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int numbers[5]={10,20,30,40,50};
+    for(int value:numbers)
+    {
+        cout<<value<<endl;
+    }
+    return 0;
+}
+
+//array input from user:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int numbers[5];
+    cout<<"enter 5 numbers: "<<endl;
+    for(int i=0;i<5;i++){
+        cin>>numbers[i];
+    }
+    cout<<"array elements:"<<endl;
+    for(int i =0;i<5;i++)
+    {
+        cout<<numbers[i]<<endl;
+    }
+    return 0;
+}
+*/
+//sum of array elements:
+#include<iostream>
+using namespace std;
+int main()
+{
+    int numbers[5]={10,20,30,40,50};
+    int sum=0;
+    for(int i=0;i<5;i++)
+    {
+        sum=sum+numbers[i];
+    }
+    
+        cout<<"sum is:"<<sum;
+    return 0;
+}

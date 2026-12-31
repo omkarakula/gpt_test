@@ -1,0 +1,88 @@
+c++ introduction:
+----------------------
+- general purpose lang
+- high-performace progaming lang
+- Bjarne Stroustrup -  Development started in 1979
+-  C++ standard was published in 1998
+- c++ supports procedural 
+Platform dependent	- C++ source code is portable, but compiled executables are platform-dependent
+- function oriented
+- oops(object oriented programming)
+- generic programming
+----------------------
+- develop software applications
+- game applications
+- operating systems
+- embedded syteam 
+..........................................
+- extension of the C
+- initially ,it was called C with Classes
+-----------------------------------------
+why C++
+- high performace
+- it support oops
+- it provides control memory management
+- it is suitable for system-level programming
+- to develop large scale applicarion
+
+-----------------------------------
+Feature of C++
+------------------
+- simple and efficient
+   int a = 10;
+   int b = 20;
+   int sum= a+b;
+   cout <<sum;
+- it support object- oriented programming
+- platform dependent 
+- High perfomance
+- mempory management
+    - new memory alllocates dynamically
+    - delete rleaes the allocated memor
+- rich standard library
+   - built-in string libraries,input/output,collection ,algorithms
+- reusability
+     - reuse through function,classes, inheritance, templates
+-----------------------------------------
+
+Applications of C++:
+---------------------------------
+- C++ is used in many industries:
+- Game Development: Used to develop high-performance games and game engines. Examples: Unreal Engine, many AAA game systems.
+- Operating Systems: Used in system software, kernels, and performance-critical components. Examples: Windows components, Linux components.
+- Embedded Systems: Used in automotive electronics, IoT devices, and hardware control systems.
+- Banking and Finance: Used in trading platforms and high-performance financial systems.
+- Engineering Software: Used in CAD, simulations, and scientific applications.
+
+
+
+C  V/S C++
+--------------
+                               
+Feature			C			C++
+Developed by		Dennis Ritchie		Bjarne Stroustrup
+Developed around		1972			1979
+Programming approach	Primarily procedural		Multi-paradigm
+Input/Output		printf(), scanf()		cout, cin
+OOP		No native class-based OOP		Supports OOP
+Classes and Objects		No			Yes
+Function overloading		No			Yes
+Operator overloading		No			Yes
+Namespace		No			Yes
+Templates			No			Yes
+Memory allocation	malloc(), calloc()		new, delete (also supports C-style allocation)                         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

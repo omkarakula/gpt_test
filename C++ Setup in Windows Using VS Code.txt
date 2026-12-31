@@ -1,0 +1,114 @@
+# C++ Setup in Windows Using VS Code:
+====================================
+
+Follow these steps to install and execute C++ programs.
+
+### Step 1: Install Visual Studio Code
+------------------------------------------------
+
+1. Visit: https://code.visualstudio.com/
+2. Download the Windows version.
+3. Run the installer and complete installation.
+4. Open VS Code.
+
+### Step 2: Install MSYS2 (C++ Compiler):
+-----------------------------------------------------------
+
+1. Visit: https://www.msys2.org/
+2. Download and install MSYS2.
+3. Open **MSYS2 UCRT64** from the Windows Start menu.
+4. Execute this command:
+
+
+>>   pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
+
+
+5. Press Enter to accept the default selection.
+6. Type `Y` and press Enter to install.
+7. Wait until the installation is completed.
+
+### Step 3: Configure Environment Variables (PATH):
+--------------------------------------------------------------------
+
+1. Search for **Edit environment variables for your account** in Windows.
+2. Open it and select `Path` under User variables.
+3. Click Edit → New.
+
+4. Add this path:
+---------------------
+
+=>  C:\msys64\ucrt64\bin
+
+
+5. Click OK and close all windows.
+
+### Step 4: Verify C++ Compiler
+
+1. Open Command Prompt or a new VS Code terminal.
+2. Execute:
+
+=> g++ --version
+
+
+3. If the GCC version appears, the compiler is successfully installed.
+
+### Step 5: Install C++ Extension in VS Code
+
+1. Open VS Code.
+2. Press `Ctrl + Shift + X`.
+3. Search for **C/C++**.
+4. Install the extension published by Microsoft.
+
+### Step 6: Create Your First C++ Program
+
+1. Create a folder named `CPP_Programs`.
+2. Open the folder in VS Code.
+3. Create a new file named `hello.cpp`.
+4. Write the following program:
+
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "Hello Omkar!";
+    return 0;
+}
+
+
+### Step 7: Compile and Execute
+
+Open the VS Code terminal using:
+
+`Ctrl + ~`
+
+Compile the program:
+
+=> g++ hello.cpp -o hello
+
+
+Execute the program in Windows PowerShell:
+
+=> .\hello.exe
+
+
+Expected Output:
+
+Hello Omkar!
+```
+
+### Important Commands
+
+| Purpose | Command |
+|---|---|
+| Check compiler | `g++ --version` |
+| Compile program | `g++ filename.cpp -o outputname` |
+| Execute program | `.\outputname.exe` |
+
+**Important Notes:**
+- VS Code is a code editor, not a compiler.
+- G++ is the C++ compiler.
+- Every time you modify your code, compile it again before executing.
+- Make sure you save your `.cpp` file before compiling.
+
