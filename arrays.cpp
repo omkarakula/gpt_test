@@ -48,6 +48,7 @@ int main()
     while(i<5)
     {
         cout<<numbers[i]<<endl;
+        i++;
     }
     return 0;
 }
@@ -130,7 +131,7 @@ int key;
 cout<<"enter elements to search:";
 cin>>key;
 bool found=false;
-for(int i=0;i<=5;i++)
+for(int i=0;i<5;i++)
 {
     if(numbers[i]==key)
     {
